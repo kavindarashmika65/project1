@@ -1,0 +1,17 @@
+# Environment files
+.env
+.env.*
+*.env
+
+# AWS private keys
+*.pem
+
+# Dependencies
+node_modules/
+
+# Build files
+build/
+dist/
+
+# Logs
+*.log
